@@ -1,4 +1,4 @@
-# 🏓 PONG Tribute
+# PONG Tribute
 
 **A just-for-fun project for that old Raspberry Pi in my drawer.**
 
